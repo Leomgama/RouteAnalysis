@@ -1,0 +1,5 @@
+# ignorando meu aqruivo de variaveis de ambiente
+.env
+
+# ignorando a pasta venv_rotas
+venv_rotas/
