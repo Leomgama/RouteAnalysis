@@ -23,6 +23,7 @@ BFLUBS operates a network of strategically located distribution branches across 
 - python-dotenv (API key management)
 
 ## 📁 Project Structure
+```
 RouteAnalysis/
 │
 ├── dados/                  # Input data files
@@ -30,6 +31,7 @@ RouteAnalysis/
 ├── Route Analysis.pdf      # Final report
 ├── requirements.txt
 └── .gitignore
+```
 
 ## 💡 Business Insight
 The emergency rerouting preserved service continuity — but at an **85.6% increase in total route distance**. The issue was not customer demand, but the operational cost of serving that demand from the wrong branch. This highlights the importance of inventory planning, branch readiness, and contingency route preparation.
